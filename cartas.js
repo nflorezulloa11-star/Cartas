@@ -1,0 +1,42 @@
+const cartas = [
+{
+    titulo: "Cuando me extrañes",
+    mensaje: `Mi amorcitooo, seguramente si estás leyendo esto es porque me extrañas y no te imaginas cuánto te extraño yo también. Tengo tantas ganas de estar contigo, de llenarte de besitos, consentirte, molestarte y abrazarte hasta que te canses de mí. Me encantaría poder estar contigo de nuevo y verte a esos ojitos y no soltarte jamás, pero amor estoy muy feliz de lo que estamos construyendo y sé que va a llegar el momento en el que podamos disfrutar de todo eso que tanto queremos. Mientras tanto acuérdate de que tienes a tu niña aquí pensando en ti y esperando con muchas ganas volver a verte. Te amo demasiado mi muñeco y la distancia siempre será un número nada más, pronto podremos estar juntos.`
+},
+{
+    titulo: "Cuando tengas un mal día",
+    mensaje: `Mi vida sé que hay días en los que simplemente nada sale como uno quiere y quisiera poder estar ahí para ti y hacerte sentir un poquito mejor. No quiero que sientas que tienes que estar bien todo el tiempo conmigo ni que tengas que guardarte las cosas que te pasan. Puedes contarme hasta lo más mínimo de tu día porque de verdad me importa saber cómo estás y cómo te sientes. No siempre voy a saber qué decirte o cómo ayudarte pero siempre voy a querer escucharte. Descansa un poquito mi cielo y no seas tan duro contigo mismo, no siempre tienes que estar al 100 pero en esos momentos apóyate en mí que yo siempre estaré para ti. Mañana será otro día y aquí tienes a tu novia que te ama con toda su alma y con quién siempre podrás contar.`
+},
+{
+    titulo: "Cuando necesites un abrazo",
+    mensaje: `Mi vida no sabes cómo quisiera tenerte aquí conmigo para darte un abrazo gigante y llenarte la carita de besitos. Cierra los ojitos un momento e imagínate que estoy ahí abrazándote y consintiéndote como tanto quisiera hacerlo, enserio si pudiera amor me teletransportaría a tu lado. Me da mucha impotencia no poder estar físicamente contigo amor cuando me necesitas pero espero que nunca dudes de que en mí siempre tendrás un apoyo incondicional y que mi amor por ti solo crece cada día más. Te debo muchos abrazos mi niño y cuando nos veamos te los voy a dar todos que me voy a quedar en ti pegada como pulguita. Te amo mi corazón.`
+},
+{
+    titulo: "Cuando estés estresado",
+    mensaje: `Mi amor yo sé lo mucho que te esfuerzas todos los días y lo importante que es para ti salir adelante y conseguir todo lo que tienes en mente. Es algo que admiro mucho de ti pero también quiero que recuerdes que está bien descansar y que no tienes que resolver toda tu vida en un solo día. Sé que a veces estás cansado y aun así buscas la manera de seguir haciendo las cosas. Me siento demasiado orgullosa de ti por eso pero también quiero que te cuides mucho. Confía en Dios y en todo lo que estás haciendo para construir tu futuro. Te amo mi vida y quiero verte cumplir tus sueños pero también quiero verte disfrutando del proceso.`
+},
+{
+    titulo: "Cuando hayamos peleado",
+    mensaje: `Amor probablemente en este momento estemos molestos o no nos estemos entendiendo muy bien. Tú y yo sabemos mejor que nadie lo difícil que ha sido llegar hasta donde estamos hoy y por eso quiero cuidar lo que tenemos. Enserio no quiero que volvamos a hacernos daño ni que por un momento de rabia olvidemos todo lo que queremos construir juntos. Quiero que aprendamos a escucharnos y a entendernos aún cuando pensemos diferente. Puede que a veces necesitemos nuestro espacio pero espero que siempre podamos hablar de lo que nos pasa con amor y respeto, al final amor somos un equipo, siempre ambos contra el problema. Te amo muñeco y quiero que sigamos aprendiendo a amarnos como Dios nos enseña.`
+},
+{
+    titulo: "Cuando dudes de ti mismo",
+    mensaje: `Mi muñeco quisiera que por un momento pudieras verte como yo te veo. No sabes lo mucho que admiro al hombre en el que te has convertido y lo feliz que me hace ver cómo has encontrado tu camino. Sé que hubo un tiempo en el que no tenías muy claro lo que querías y por eso me parece aún más lindo ver todo lo que has cambiado y cómo Dios ha obrado en tu vida. Eres un hombre demasiado capaz con unas ganas enormes de comerte el mundo y un corazón único. No dejes que un mal momento te haga olvidar todo lo que has avanzado, yo enserio creo mucho en ti mi amor y espero que tú también siempre lo hagas porque no todo será fácil pero nunca olvides hasta dónde has llegado y todo lo que aún te queda de camino.`
+},
+{
+    titulo: "Cuando te sientas solo",
+    mensaje: `Mi cielito sé que estar tan lejos de muchas de las personas que quieres no siempre debe ser fácil y me encantaría poder acompañarte en esos momentos en los que te sientes solo. Quiero que sepas que puedes buscarme cuando quieras aunque sea para hablar de cualquier cosa o simplemente hacernos compañía. Sabes que me hace muy feliz y me encanta saber de ti y compartir contigo hasta las cosas más simples. También quiero que recuerdes que Dios está contigo incluso en esos momentos en los que todo se siente tan difícil. Te mando un abrazo gigante desde aquí mi niño, nunca vas a estar solo, siempre me vas a tener a mí.`
+},
+{
+    titulo: "Cuando necesites motivación",
+    mensaje: `Mi amor sé que tienes muchos sueños y que a veces el camino para conseguirlos puede ser difícil pero nunca olvides por qué empezaste ni todo lo que quieres lograr. Admiro mucho esas ganas que tienes de salir adelante y de comerte el mundo porque incluso cuando estás cansado siempre encuentras la manera de seguir. Sé que vas a llegar muy lejos mi vida y me hace muy feliz pensar que voy a poder acompañarte y verte cumplir todas esas cosas de las que tanto me hablas. Nunca dejes de confiar en Dios ni en las capacidades que Él te ha dado. Habrá días buenos y otros en los que las cosas no salgan como esperabas pero eso no significa que no lo vayas a conseguir. Tienes toda una vida por delante mi muñeco y sé que vas a hacer cosas increíbles. Quiero verte crecer y conseguir todo eso que alguna vez soñaste y que algún día puedas mirar atrás y sentirte orgulloso de ti mismo así como yo me siento orgullosa de ti hoy. Te amo mi corazón y siempre voy a estar aquí apoyándote y celebrando cada paso que des.`
+},
+{
+    titulo: "Cuando quieras imaginar nuestro futuro",
+    mensaje: `Mi amor no sabes cuántas veces me pongo a imaginar cómo sería nuestra vida juntos. Me hace mucha ilusión pensar en tener nuestra casita algún día y poder despertarme contigo, hacernos la comidita, salir a hacer mercado juntos y acostarnos a hablar de cómo nos fue en el día, orar juntos, tener nuestra rutina y conversaciones de cualquier cosa en la cocina o en la sala. Quiero conocer lugares contigo y verte cumplir todos esos sueños tan grandes que tienes mientras yo también cumplo los míos. Quiero que construyamos un hogar en el que nos sintamos tranquilos y amados y en el que Dios siempre esté presente. Sé que todavía tenemos mucho camino por recorrer pero me hace demasiado feliz imaginar todas las cosas que nos faltan por vivir mi vida, en especial conocer el mundo juntos, ser padres y tener a nuestros chiquitos por ahí y a nuestros Rocky y Tommy, tener nuestro hogar que tú vas a diseñar y que juntos haremos hogar. Crecer y envejecer a tu lado es mi único sueño.`
+},
+{
+    titulo: "Cuando quieras saber cuánto te amo",
+    mensaje: `Mi corazón han pasado más de dos años desde que nos conocimos y tú sabes todo lo que hemos vivido en ese tiempo. Hubo momentos muy lindos y otros que nos dolieron muchísimo pero desde ese 14 de octubre que volviste a buscarme después de tanto siento que estamos viviendo algo completamente diferente. Me hace muy feliz poder tener contigo esa relación que tantas veces quisimos y sentir que ahora sí estamos construyendo algo especial y para toda la vida, literlamente es mi sueño hecho realidad. Amo al hombre que eres hoy y admiro tu corazón, tus ganas de salir adelante y la manera en la que Dios ha transformado tu vida. Estoy demasiado enamorada de ti mi amor y quiero seguir conociéndote y aprendiendo a amarte cada día mejor. Le pido mucho a Dios que nos guíe y nos permita cuidar esto tan lindo que tenemos. Te amo con todo mi corazoncito mi muñeco.`
+}
+];
